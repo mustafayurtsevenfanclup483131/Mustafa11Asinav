@@ -1,0 +1,1 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Bakımda</title><link rel="stylesheet" href="/css/app.css"><body class="maintenance"><h1>Kısa bir mola.</h1><p>Kod Günlüğü şu anda bakımda.</p></body></html>
